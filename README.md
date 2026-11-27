@@ -2,9 +2,10 @@
 
 # Hi, I'm Sriram C. 👋
 
-**Electronics & Communication Engineering (ECE) Student**  
+**B.E. Electronics & Communication Engineering (ECE) — Saveetha University (2024–2028)**  
 *RF & Antenna Engineering · 5G/6G & Optical Communication · Embedded Systems & IoT · Edge AI*
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sriram_C.-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sriram302006/)
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
